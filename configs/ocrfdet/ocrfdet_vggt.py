@@ -255,7 +255,7 @@ for key in ['val', 'test']:
 data['train']['dataset'].update(share_data_config)
 
 # Optimizer
-lr_all = 2e-4
+lr_all = 2.2e-4
 # lr_all = 2e-4
 lr_mult_all = 2
 optimizer = dict(type='AdamW', lr=lr_all, weight_decay=1e-2, 
