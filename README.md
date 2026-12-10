@@ -44,7 +44,7 @@ This repository presents the journal extension of OcRFDet, extending the origina
 | Config    | Frames | mAP  |  NDS |                                             Results                                                  |
 |:---------:|:------:|:----:|:----:|:--------------------------------------------------------------------------------------------------:|
 |**OcRFDet**|    8   | 57.2 | 64.8 |[GoogleDrive](https://drive.google.com/file/d/1iJWmquYLXv5mRAaWbP6ThBgjrPVvzv5Q/view?usp=drive_link)|
-|**GeoEnhDet**|    8   | 58.6 | 66.2 |-|
+|**GeoEnhDet**|    8   | 58.6 | 66.2 |[GoogleDrive](https://drive.google.com/file/d/1p5iysCo2u7MimY3ss6Vykcerf0WRUoUK/view?usp=drive_link)|
 
 ## Get Started
 
