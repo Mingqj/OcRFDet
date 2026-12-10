@@ -38,7 +38,7 @@ This repository presents the journal extension of OcRFDet, extending the origina
 | Config                                    | Frames | mAP  | NDS |                                                Model                                                |
 |:-----------------------------------------:|:------:|:----:|:----:|:--------------------------------------------------------------------------------------------------:|
 | [**OcRFDet**](configs/ocrfdet/ocrfdet.py) |    2   | 40.0 | 50.9 |[GoogleDrive](https://drive.google.com/file/d/1xvFha8d3OucWoxgL3w3Z1MNmh_HhiyWs/view?usp=drive_link)|
-| [**GeoEnhDet**](configs/ocrfdet/ocrfdet_vggt.py) |    2   | 40.4 | 51.3 |-|
+| [**GeoEnhDet**](configs/ocrfdet/ocrfdet_vggt.py) |    2   | 40.4 | 51.3 |[GoogleDrive](https://drive.google.com/file/d/1p_zN2N46lm_fdAuH8Zi8N8REydYI-ceO/view?usp=drive_link)|
 
 **nuScenes test set**
 | Config    | Frames | mAP  |  NDS |                                             Results                                                  |
