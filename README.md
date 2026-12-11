@@ -96,7 +96,7 @@ bash tools/dist_train.sh configs/ocrfdet/ocrfdet.py 8
 
 #### 📋 Test OcRFDet model
 ```shell
-bash tools/dist_test.sh configs/ocrfdet/ocrfdet.py  work_dirs/ocrfdet/epoch_20_ema.pth 8 --no-aavt --eval mAP
+bash tools/dist_test.sh configs/ocrfdet/ocrfdet.py  work_dirs/ocrfdet/OcRFDet_val.pth 8 --no-aavt --eval mAP
 ```
 
 #### 🏋️ Train GeoEnhDet model
@@ -106,7 +106,7 @@ bash tools/dist_train.sh configs/ocrfdet/ocrfdet_vggt.py 8
 
 #### 📋 Test GeoEnhDet model
 ```shell
-bash tools/dist_test.sh configs/ocrfdet/ocrfdet_vggt.py  work_dirs/ocrfdet_vggt/epoch_20_ema.pth 8 --no-aavt --eval mAP
+bash tools/dist_test.sh configs/ocrfdet/ocrfdet_vggt.py  work_dirs/ocrfdet_vggt/GeoEnhDet_val.pth 8 --no-aavt --eval mAP
 ```
 
 
